@@ -1,0 +1,1 @@
+tar --exclude=node_modules --exclude=.git --exclude=android\.gradle --exclude=android\build --exclude=ios\build --exclude=build --exclude=dist --exclude=coverage --exclude=*.log -czvf react-native-project.tar.gz . 
